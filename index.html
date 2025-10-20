@@ -1,0 +1,678 @@
+      <!DOCTYPE html>
+      <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Techify Algorithm Technologies LLC</title>
+
+        <!-- Bootstrap + Icons -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+        
+
+  <style>
+    /* Background video styling */
+    .bg-video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    /* Navbar */
+    .navbar {
+      transition: background-color 0.4s, box-shadow 0.4s;
+      padding: 15px 0;
+    }
+
+    .navbar-transparent {
+      background-color: transparent !important;
+    }
+
+    .navbar-scrolled {
+      background-color: white !important;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar a {
+      transition: color 0.3s;
+    }
+
+    .navbar-transparent .nav-link,
+    .navbar-transparent .navbar-brand,
+    .navbar-transparent .btn-success {
+      color: white !important;
+    }
+
+    .navbar-scrolled .nav-link {
+      color: black !important;
+    }
+
+    .navbar-scrolled .navbar-brand {
+      color: black !important;
+    }
+
+    .navbar-scrolled .btn-success {
+      background-color: #2a6b6f !important;
+      border-color: #2a6b6f !important;
+      color: white !important;
+    }
+
+    /* Hero section */
+    .hero-section {
+      height: 100vh;
+       display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding-top: 100px;
+    }
+
+    .hero-section h2 {
+      font-size: 1.6rem;
+      font-weight: 400;
+    }
+
+    .hero-section h1 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      line-height: 1.4;
+    }
+
+    /* Get Started button */
+    .btn-get-started {
+      margin-top: 25px;
+      background-color: transparent;
+      border: 2px solid white;
+      color: white;
+      font-size: 1.2rem;
+      font-weight: 500;
+      padding: 15px 50px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .btn-get-started:hover {
+      background-color: #2a6b6f;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    /* Info boxes below */
+    .info-section {
+      background-color: white;
+      color: black;
+      padding: 80px 0;
+    }
+
+    .info-section i {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .info-section h6 {
+      font-weight: 600;
+      margin-top: 10px;
+    }
+
+    .info-section p {
+      color: #555;
+      font-size: 0.95rem;
+    }
+    .circle{
+    color: #13969d;
+    text-align: center;
+    width: 36px;
+    height: 36px;
+    border: 2px solid #11a4ac;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin: 0 auto;
+    position: relative;
+      
+    }
+   
+       /* Keeps circles above the line */
+
+
+    /* Smooth scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background Video -->
+  <video class="bg-video" autoplay loop muted playsinline>
+    <source src="sunset.mp4" type="video/mp4" />
+  </video>
+
+  <div class="topbar first-template" id="first-template">
+  <div class="container">
+    <div class="topbar-contact mt-1 d-flex" style="margin-left: -10px;">
+      <a href="tel:+97145645797" style="color: white;">+971 4 564 5797</a>
+      <span style="color: white; margin: 0 8px;">|</span>
+      <a href="mailto:sales@techify.ae" style="color: white;">sales@techify.ae</a>
+    </div>
+  </div>
+</div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-transparent" id="navbar">
+    <div class="container">
+      <a class="navbar-brand fs-1" href="#">
+        <img src="techify.png" alt="Techify" height="30" width="150" class="me-2">
+      </a>
+
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+        aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarScroll">
+        <ul class="navbar-nav ms-auto my-2 my-lg-0 navbar-nav-scroll">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+           <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolios.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="faqs.html">FAQs</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Products</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#smart-assistant.html">Techify Smart Assistant</a></li>
+              <li><a class="dropdown-item" href="#it-services.html">Techify IT Services</a></li>
+              <li><a class="dropdown-item" href="#networking.html">Techify Networking</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#others.html">Techify Others</a></li>
+              <li><a class="dropdown-item" href="#artificial-intelligence.html">Artificial Intelligence</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#contact-us.html" class="btn btn-success btn-lg ms-3" style="color: white;">Lets Talk</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content" style="display:inline-block; text-align: left;">
+      <h2>Techify Algorithm Technologies LLC</h2>
+      <h1 style="margin-top: 10px;">We are One Stop Shop<br>for your Technologies need</h1>
+      <button class="btn btn-get-started" style="margin-left: 0%;">Get Started</button>
+    </div>
+<section class="text-center p-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <!-- airplane -->
+        <div class="col-md-3">
+          <i class="bi bi-airplane fs-1"></i>
+          <h6>IT DATA STRUCTURE</h6>
+          <p>We believe in modular design approach, 
+            we diminish the effect of a 
+            “single point of failure” and make 
+            it easier for components and
+             systems to be swapped out..</p>
+        </div>
+        <!-- laptop -->
+        <div class="col-md-3">
+          <i class="bi bi-laptop fs-1"></i>
+          <h6>Networking</h6>
+          <p>Our custom software development services
+             help clients build and integrate sophisticated
+             business applications and websites 
+             using cutting-edge technologies and tools.</p>
+        </div>
+        <!-- circle -->
+        <div class="col-md-3">
+          <i class="bi bi-person-circle fs-1"></i>
+          <h6>User</h6>
+          <p>We have experts in our team
+             for each of the technologies
+             so that we stay ahead of the curve 
+             and usher our customers towards success.</p>
+        </div>
+
+         <!-- coin -->
+        <div class="col-md-3">
+          <i class="bi bi-coin fs-1"></i>
+          <h6>Earning</h6>
+          <p>We design projects with an objective
+             to reduce maintenance costs and 
+            downtime when upgrading or maintaining.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  </section>
+
+  <!-- Info Section -->
+  
+
+  <!--three-rows -->
+  
+  <section class="row" style="margin-top: 1%;" >
+      <div class=" row">
+        <div class="col-md-4 g-1" style="margin-top: 3%;">
+          <h1 style="margin-left: 10%;">Grow Your business</h1>
+        </div>
+
+       <div class="col-md-4 g-1">
+         <ul style="margin-left: -20px; margin-top: 3%;">Techify is a Dubai Based Company
+           that Provides Information and
+           Communication Technology (ICT)
+           Services and Software Solutions.
+           Specializes in Providing Cost effective
+           and cutting-edge Technology solutions
+           and most effectively simplifying the most
+           advanced technologies for its customers
+           enabling them to benefit from all the
+           features and in the end help them to
+           manage and maintain their 
+           IT Infrastructure at its best for prolong
+          running.</ul> 
+       </div>
+      <div class="col-md-4">
+        <h4 style="margin-left:-20px;padding-left: 0px;">Our Expertise Covers:</h4>
+        <ul>
+          <li>Infrastructure, Networking, Hardware and Software.</li>
+          <li>Consulting,Software Development,Web Development,Mobile Apps Development.</li>
+          <li>Consulting, Software Development ,Web Development,Mobile Apps Development.</li>
+          <li>Help Desk , Support, Annual Maintenance Contracts, Service Level Agreements.</li>
+          <li>Help Desk , Support, Annual Maintenance Contracts, Service Level Agreements.</li>
+          <li> Health Care and Education Software Deployment and Support.</li>
+          </ul>
+       </div>
+    </section>  
+
+    <div class="row" style="margin-bottom: 10px;">
+   
+        <div class="col-md-6 p-0" 
+     style="background-image: url('Capture.PNG'); 
+            background-size: contain; 
+            background-repeat: no-repeat; 
+            background-position: center; ">
+</div>
+
+        <div class="col-md-6" style="text-align: left;justify-content: left; background-color:aliceblue; gap: 10px;" >
+          <h1 style="margin-top:2%; margin-left: 15%; margin-bottom: 20px; ">
+            Build your dream <br>
+            custom Software
+          </h1>
+          
+          <div class="row">
+            <div class="col-md-2"></div>
+            <div class="col-md-2 d-flex flex-column align-items-start" style="gap: 3.5rem;">
+              <i class="bi bi-window-plus" style="color: #2a6b6f; font-size: 2rem;"></i>
+              <i class="bi bi-phone-flip" style="color: #2a6b6f; font-size:2rem;"></i>
+              <i class="bi bi-person-plus" style="color: #2a6b6f; font-size:2rem;"></i>
+            </div>
+            <div class="col-md-6 " style="margin-left: -60px; margin-top:-5px;">
+              <h6>Web App Development</h6>
+              <p>Get One-Stop Solution for all your departments.
+                 Build strong management to gain complete control
+                and real-time visibility
+                of your data.</p>
+              <h6>Mobile Application Development</h6>
+              <p>Get One-Stop Solution for all your departments.
+                 Build strong management to gain complete control
+                and real-time visibility
+                of your data.</p>
+              <h6>Software Support</h6>
+              <p>Hand over your IT Department to Techify,
+                 Our Software Support Team will handle
+                Various Software issues and Maintenance
+                 Routine to keep Your Software updated and
+                functional..</p>
+            </div>
+         </div>
+      </div>
+
+      <div class="row" style="justify-content: center; text-align: center; margin-top: 5%;">
+
+          <h4 style="font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">    
+          <a href="index.html" class="text-decoration-none ;" style="color: #13969d;" >
+            Learn More
+          </a>about Techify Algorithm Technologies LLC.</h4>
+      </div>
+      <div class="kd-separator above_title" style=" justify-items: center; margin-top: 5px; margin-bottom: 5px;">
+          <div class="kd-separator-line" style="height: 3px; background:#13969d; width:50px; display: block;"></div>
+      </div>
+      <div class="row text-center">
+        <div class="col-md-12"><h2>Techify's differentiation point comes with <br> three simple principles</h2></div>
+      </div>
+      <!--style-->
+      <style>
+  .line {
+    position: absolute;
+    top: 15px;           /* adjust to align with circles */
+    left: 10%;           /* controls starting point */
+    width: 80%;          /* controls line length */
+    height: 3px;
+    background-color: #11a4ac;
+    border: none;
+    z-index: 0;          /* stays behind circles */
+  }
+
+  .circle {
+    width: 60px;
+    height: 60px;
+   
+    color: #11a4ac;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 10px;
+    z-index: 1;          /* stays above line */
+    position: relative;
+    font-size:x-large;
+  }
+</style>
+      <!-- line -->
+      <div class="container text-center mt-5 position-relative">
+        <hr class="line" style=" background-color: #11a4ac; height: 3px; border:none;">
+        <div class="row">
+          <div class="col-md-4">
+              <div class="circle">1</div>
+              <p>True collaboration with <br> 
+                customers and partners</p>
+          </div>
+
+            <div class="col-md-4">
+              <div class="circle">2</div>
+              <p>Complete understanding <br>
+                of customers business</p>
+           </div>
+
+            <div class="col-md-4 " >
+              <div class="circle">3</div>
+              <p>Persistence in finishing<br> 
+                the job whatever it takes</p>
+           </div>
+           <div class="text-center mt-4">
+            <a href="contact.html" class="btn btn-learn px-4 py-6" >
+                Learn More
+            </a>
+                    <style>
+                      .btn-learn{
+                          
+                          border-radius: 5px;
+                          color: white;
+                          font-size: x-large;
+                          background-color: #11a4ac;
+                          margin-bottom: 40px;
+                          margin-top: 30px;
+
+                      }
+                      .btn-learn:hover{
+                        border: 2px solid #11a4ac;
+                          border-radius: 5px;
+                          color: #11a4ac;
+                          font-size: x-large;
+                          background-color: white;
+
+                      }
+                    </style>
+          </div>
+        </div>
+      </div>
+            <div class="container-fluid" >
+              <div class="row " style="margin-top: 2%; margin-bottom: 2%; position:relative;margin-left: auto; background-color:aliceblue; font-family: 'Poppins', sans-serif;">
+                <div class="md-4 " >
+                  <img src="pic2.png" height="500px" width="500px">
+                </div>
+                <div class="col-md-8" style="text-align: left;justify-content: center; margin-left: 50%; margin-bottom: 5%; position: absolute; margin-top: 5%; font-family:; ">
+                  <h1>We provide the exceptional<br> service we'd want to<br> experience ourselves</h1>
+                  <h6 style="color: #565d5b;">We Communicate in a Timely Manner. Understand and<br> Solve Problem.
+                  Always Offer Choices Go Above and <br> Beyond Expectations
+                  Turn Lemons Into Lemonade.<br> Attempt to Transform Them. Offer Compensation.
+                  </h6>
+                  <!-- Animation -->
+                  <div class="animation-container" style="width: 100%; max-width: 400px;">
+                  <div class="mb-3">
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                      <span>Customer Satisfaction</span>
+                      <span>100%</span>
+                    </div>
+                    <div class="progress-bar blue"></div>
+                  </div>
+
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                      <span>Performance</span>
+                      <span>100%</span>
+                    </div>
+                    <div class="progress-bar green"></div>
+                  </div>
+                </div>
+
+                <style>
+                .progress-bar {
+                  height: 8px;
+                  width: 0;
+                  border-radius: 5px;
+                  background-color: #007bff;
+                  animation: fillAnimation 2s forwards;
+                }
+
+                /* Different colors for variety */
+                .progress-bar.green {
+                  background-color: #28a745;
+                  animation: fillAnimation2 2s forwards;
+                }
+
+                /* Animations for each bar */
+                @keyframes fillAnimation {
+                  from { width: 0%; }
+                  to { width: 80%; } /* set your desired fill width */
+                }
+
+                @keyframes fillAnimation2 {
+                  from { width: 0%; }
+                  to { width: 80%; } /* customize percentage */
+                }
+                </style>
+                   </div>
+            </div>
+
+
+<div class="row ">
+<div class="col-md-12 text-center" style="font-family: Poppins; justify-content: center;">
+   <h2>Featured projects</h2>
+    <div class="kd-separator above_title" style=" justify-items: center; margin-top: 2%; margin-bottom: 4px;">
+          <div class="kd-separator-line" style="height: 3px; background:#13969d; width:50px; display: block;"></div>
+    <h6 style="color: #565d5b; margin-top: 2%;">
+      We design, build and support websites and apps for clients <br>worldwide. We make your business stand out.
+    </h6>      
+</div>
+</div>  
+</div>    
+  </section> 
+                   <!--  blank space and line -->
+                    <div style="height: 50%;"></div>
+                    <hr>
+
+
+
+<!-- want work Together? -->
+
+                  <div class="row g-0">
+  <div class="col-12 col-md-8 offset-md-2"> <!-- optional centering -->
+    <div class="row align-items-center mt-5">
+
+      <!-- Left column: text -->
+      <div class="col-md-6 ps-5">
+        <h3 style="font-family: Poppins;">Want to Work Together?</h3>
+        <p style="color: #565d5b; font-family: Poppins; text-align: left;">
+          Get answers and advice from people you want it from. 
+          Techify designers and developers will help 
+          you create awesome websites for your startup.
+        </p>
+      </div>
+
+      <!-- Right column: button -->
+      <div class="col-md-6 mb-3 text-md-end pe-5">
+         <a href="contact.html" class="btn btn-learn px-4 py-6" >
+                Contact Us
+            </a>
+      </div>
+
+    </div>
+  </div>
+</div>
+          <!-- Maps and form -->
+
+          <div class="container" style=" background-color: aliceblue;">
+            <div class="row" style="margin-top: 5%; margin-bottom: 5%;">
+              <div class="col-md-6 col-sm-6">
+                <iframe
+                src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d225.79350010965916!2d55.18978417716177!3d25.112149960870166!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1760349718511!5m2!1sen!2sus"
+                width="100%"
+                height="100%"
+                style="border:0; border-radius: 10px;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+              </div>
+              <!-- Form -->
+             <div class="col-md-6 col-sm-6 col-lg-6">
+                <form style="justify-content: center;">
+                <h3 style="font-family: Poppins; margin-bottom: 20px;">Let's start a project together</h3>                  
+                  <div class="mb-3">
+                    <input type="text" class="form-control" id="name" rows="3" placeholder="Your Name">
+                  </div>
+                  <div class="mb-3">
+                    <input type="email" class="form-control" id="email" rows="3" placeholder="Your Email">
+                  </div>
+                  <div class="mb-4">
+                    <textarea class="form-control" name="Your Message" id="Message" rows="10" columns="40" placeholder="Your Message"></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-learn px-4 py-2">Send Message</button>
+
+
+                </form>
+              </div>
+</div>
+
+
+
+
+
+<!-- Footer -->
+
+ <div class="footer" style="background-color: #000000; color: white;
+padding: 20px; font-family: Poppins;">
+    <div class="row">
+ 
+      <!-- row1-footer -->
+    <div class="col-md-3 mt-4 mb-3">
+        <h6 style="font-weight:900; font-size: larger;">About Us</h6><br>
+       <div class="buttons">
+        <a href="services.html" style=" color: white;"> Services </a><br>
+        <a href="faqs.html" style=" color: white;"> FAQs </a><br>
+        <a href="portfolios.html" style=" color: white;"> Portfolios </a><br>
+        <a href="800amc.html" style=" color: white;"> 800 AMC </a><br>
+       </div>
+    </div>
+        <!-- row2-footer -->
+     <div class="col-md-3 mt-4 mb-3">
+        <h6 style="font-weight:900; font-size: larger;">Additional Links</h6> <br>
+      <div class="buttons" >
+        <a href="ai.html" style=" color: white;"> Artificial Intelligence </a><br>
+        <a href="simple accounting.html" style=" color: white;"> Simple Accounting</a><br>
+        <a href="contact.html" style=" color: white;"> Contact Us </a><br>
+        <a href="about-us.html" style=" color: white;"> About Us </a><br>
+      </div>
+    </div> 
+ 
+       <!-- row3-footer -->
+      <div class="col-md-3 mt-4 mb-3">
+        <h6 style="font-weight:900; font-size: larger;">Follow Us</h6><br>
+      <div class="buttons">
+         <!-- icons row -->
+         <div class="row justify-content-center">
+              <div class="d-flex gap-3">
+                <a href="https://www.facebook.com/techify.algorithms/">
+                  <i class="bi bi-facebook" style="color: #007bff; font-size: 1.5rem;"></i>
+                </a>
+                <a href="https://www.instagram.com/techify.algorithms/">
+                  <i class="bi bi-twitter" style="color: #007bff; font-size: 1.5rem;"></i>
+                </a>
+                <a href="https://www.linkedin.com/company/techify-algorithms/">
+                  <i class="bi bi-linkedin" style="color: #0A66C2; font-size: 1.5rem;"></i>
+                </a>
+              </div>
+            </div>
+            <br>
+            <p> Email: sales@techify.ae<br>
+                Phone: +971 4 564 5797<br>
+                Mobile: +971 52 889 0580 </p>
+        </div> 
+        </div>
+
+ 
+       <!-- row4-footer -->
+       <div class="col-md-3 mt-4 mb-3">
+        <h6 style="font-weight:900; font-size: larger;">Techify Algorithm Technologies LLC, Dubai, UAE</h6><br>
+        <p> Providing Cost effective <br>and high-tech Technology solutions<br> and maintain IT Infrastructure at its best<br>
+           for prolong running.</p>
+    </div> 
+</div>
+    <div class="col-md-12"></div>
+          <p style="color: rgb(205, 202, 202); text-align: center;">
+          © 2023 Techify Algorithm Technologies LLC, Dubai, UAE. All Rights Reserved</p>
+          <h6 style="text-align: center; color: white;" >Blog</h6>
+    </div>
+  
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+  
+
+  <!-- Scripts -->  
+  <script>
+    // Navbar scroll color change
+    window.addEventListener('scroll', function () {
+      const navbar = document.querySelector('.navbar');
+      if (window.scrollY > 100) {
+        navbar.classList.add('navbar-scrolled');
+        navbar.classList.remove('navbar-transparent');
+      } else {
+        navbar.classList.remove('navbar-scrolled');
+        navbar.classList.add('navbar-transparent');
+      }
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
